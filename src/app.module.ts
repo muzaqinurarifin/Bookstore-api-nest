@@ -14,6 +14,10 @@ import { BookAuthorsModule } from './book_authors/book_authors.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
 import { ShipmentsModule } from './shipments/shipments.module.js';
 import { BanksModule } from './banks/banks.module.js';
+import { RolesModule } from './roles/roles.module.js';
+import { PermissionsModule } from './permissions/permissions.module.js';
+import { AuthModule } from './auth/auth.module.js';
+import { UsersModule } from './users/users.module.js';
 
 @Module({
   imports: [
@@ -51,6 +55,10 @@ import { BanksModule } from './banks/banks.module.js';
     PaymentsModule,
     ShipmentsModule,
     BanksModule,
+    RolesModule,
+    PermissionsModule,
+    AuthModule,
+    UsersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
